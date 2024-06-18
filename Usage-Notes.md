@@ -30,8 +30,8 @@ Notekit's default directory in the latest 0.2.0 Appimage release will be somethi
 If you want to change colors or syntax highlighting rules, you can edit both in the `sourceview/` subfolder within the program's default directory.
 
 ### Stylesheet and troubleshooting
-- The program loads a Gtk+ stylesheet located in data/stylesheet.css. If there are parts of the interface that appear incorrect, clear it.
+- The program loads a Gtk+ stylesheet located in `data/stylesheet.css`. If there are parts of the interface that appear incorrect, clear it.
 
 ## Troubleshooting
 ### Stylesheet
-- The program loads a Gtk+ stylesheet located in data/stylesheet.css. If there are parts of the interface that appear incorrect, clear it.
+- The program loads a Gtk+ stylesheet located in `data/stylesheet.css` in which you can make changes to the styling.
